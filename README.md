@@ -7,9 +7,6 @@ Implémentation **propre, testée et documentée** du modèle de Markowitz sur 2
 > Projet réalisé dans le cadre d'un Master en Finance quantitative (PFE).
 > **Outil pédagogique et d'analyse — pas un conseil en investissement.**
 
-![Frontière efficiente](docs/images/frontiere_efficiente.png)
-
-<sub>Figures générées sur <b>données simulées</b> (démo). Relancez `python scripts/make_figures.py` après avoir collecté vos cours réels.</sub>
 
 ---
 
@@ -89,12 +86,6 @@ Requêtes séquentielles et espacées ; respectez les conditions d'utilisation d
 « krach » de −90 %. Le nettoyage écarte automatiquement tout titre dont le cours bouge de plus de 30 % en une séance
 (motif affiché ; seuil réglable dans le dashboard).
 
-### Autres commandes
-
-```bash
-pytest                                  # tests unitaires et de collecte (hors ligne)
-python scripts/make_figures.py          # régénère les images du README
-```
 
 ## 🗂️ Structure
 
@@ -136,8 +127,6 @@ markowitz-bvc/
 au-delà de 20 titres la matrice devient instable. Le dashboard affiche un compteur `n / 20`, une explication (bouton
 « ⚠️ Règle des 20 actifs ») et **bloque le calcul** au-delà de 20.
 
-![Dashboard](docs/images/dashboard.png)
-
 
 
 ## 🔍 Choix de modélisation et points d'attention
@@ -169,5 +158,3 @@ Portfolio Frontier* · Ledoit, O. & Wolf, M. (2004), *A well-conditioned estimat
 Données : [Bourse de Casablanca](https://www.casablanca-bourse.com/).
 
 
-
-MIT — voir [LICENSE](LICENSE).
